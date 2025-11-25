@@ -21,7 +21,9 @@ def get_all_data_view(request):
   {"roll": 7, "name": "Vikram Singh", "marks": 73},
   {"roll": 8, "name": "Neha Kulkarni", "marks": 89},
   {"roll": 9, "name": "Sagar Joshi", "marks": 81},
-  {"roll": 10, "name": "Kiran Pawar", "marks": 78}
+  {"roll": 10, "name": "Kiran Pawar", "marks": 78},
+  {"roll": 11, "name": "devesh Pawar", "marks": 88}
+
 ]
 
     return Response(db)
